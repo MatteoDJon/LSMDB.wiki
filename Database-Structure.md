@@ -1,7 +1,7 @@
 ## Database Explanation
 
 The ER schema in the figure shows the relational structure of the database implemented by the Mysql server of the application.
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/ER.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/ER.png)
 
 This structure is implemented through the use of four tables
 - **Azienda**
@@ -10,7 +10,7 @@ This structure is implemented through the use of four tables
 - **Messaggio**
 
 illustrated in detail in the model below
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/er_details.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/er_details.png)
 
 Below are the four tables with detailed explanations of their fields.
 
