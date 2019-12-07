@@ -1,4 +1,4 @@
-![archetture diagram](https://github.com/guidogagl/LSMDB/blob/master/img/useCaseDiagram.png)
+![archetture diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/useCaseDiagram.png)
 
 The application provides to the user six different main functionalities:
 
