@@ -1,4 +1,4 @@
-![SoftwareArchitectureDiagram](https://github.com/guidogagl/LSMDB/blob/master/img/softwareArchitectureJPAMulti.png)
+![SoftwareArchitectureDiagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/softwareArchitectureJPAMulti.png)
 
 The software architecture-jpa shares with the software architecture-jdbc both the fact of being multi-client and the three-level structure (front-end, middleware and back-end) whose two out of three are identical (front end and middleware). What distinguishes them is the back-end level.
 In this case, in fact, the back-end, although having the same task, is made up of the following packages:
