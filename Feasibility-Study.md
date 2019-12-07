@@ -91,7 +91,7 @@ At the server side, creating a key-value cluster could avoid the single point of
 In this section there are analyzed the main problems and the proposed solutions regarding the possibility to translate the data mode for this application from MySQL to a key-value model.
 
 We start from doing some considerations on the ER diagram of the database  used in the application and shown in the picture below:
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/ER.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/ER.png)
 
 The entities of this database are strongly related between themselves. Every relationship types are "one to many" and there are entity which alone are not very meaningful. This kind of model is not simple to translate to a not-relational one.
 
@@ -103,7 +103,7 @@ In order to simplify the data model it is supposed that every client could conne
 
 The software architecture of this model is explained in the figure below.
 
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/fs_sfw_arch.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/fs_sfw_arch.png)
 
 Since that every client has its own key-value database, the data model could be simplified in order to retrieve only the client-related informations and not the entire data model. In order to do so every entities of the relational data-model has to be analysed trying to understand if it is necessary or not in the new model.
 
@@ -135,7 +135,7 @@ Due to the fact that the system has to perform a two-phase commit it is importan
 ### Reads-informations
 It starts from the consideration that the key-value model has to handle only the specific-client-side information that are stored in the relational model. If this kinds of information are extracted from the relational model a new relational model, as shown below, is obtained.
 
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/er_simply.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/er_simply.png)
 
 Every client needs to read specific informations obtained by querying the MySQL server. Specifically every client needs to read:
 
@@ -151,7 +151,7 @@ An example of the bucket is shown below:
 Every client needs to write only few informations to the server; these informations are stored by MySQL-server and, in order to make a two-phase commit, are previously stored in the key-value database, so it is important to keep all the informations consistent with the relational model.
 
 The picture below shows the simplified ER relational model in order to retrieve only the write-client-side information. 
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/er_simply_wr.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/er_simply_wr.png)
 
 * Progetto table - the application permits to every client to insert a new project into the MySQL-database; in this case, the Progetto information are only the ones requested in the relational model.
 
@@ -255,7 +255,7 @@ So it is possibile to split in two parts the key-value database in the horizonta
 This implementation strongly increments the horizontal scalability of the key-value data model and strongly increases the partition-protection and availability of the entire system: if one of this two nodes goes offline, the system could start to comunicate with the MySQL-server only for the specific type of data stored in the offline-node and continue to use the online-one as usual. 
 
 The picture below shows the software architecture of the sharded-model
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/sf_arch_sh1.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/sf_arch_sh1.png)
 
 Another advantage of this solution is related to the choice of the key in the key-value database: since that the write-informations and the read-informations are store in two different nodes, there is no reason to discern this two information using the key, that is related to the information stored in one particular node.
 
@@ -334,7 +334,7 @@ AziendaEntity:Tesla:cap= 09071
 Following this though flow it is possible to apply all the considerations done from the read and write informations, with the update, insert and delete ones. In order to do this, it is necessary to create a cluster of 4 shards, such that  every one of them contains its specific information. This method simplifes a lot the key structure of the key-value model, that in this case will became the same for all the shards.
 
 The picture below shows the software architecture of the new system with a cluster of 4 shard.
-![ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/fs_sfw_sh2.png)
+![ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/fs_sfw_sh2.png)
 
 In the "read" shard one may have:
 
