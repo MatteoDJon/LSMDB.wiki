@@ -209,7 +209,7 @@ In order to solve the point 1 problem, it is assumed that there are no rows with
 
 ### Gestore
 
-The class Gestore has the purpose of creating a "scheduler" that will execute the routine of data exchange from shards to database and viceversa; then the routine has to update the messages table, projects table and agencies box, every 60 seconds (this class belongs to the applicationMiddle package)
+The class Gestore has the purpose of creating a "scheduler" that will execute the routine of data exchange from shards to database and viceversa; then the routine has to update the messages table, projects table and agencies box, every 30 seconds (this class belongs to the applicationMiddle package)
 
 Private attributes:
 
@@ -245,7 +245,7 @@ task = new TimerTask()
 					
 	}
 };
-timer.schedule(task, 0, 15000);
+timer.schedule(task, 0, 30000);
 
 ```
 
