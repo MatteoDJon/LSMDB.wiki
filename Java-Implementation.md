@@ -1,5 +1,5 @@
 
-![SoftwareArchitectureDiagram](https://github.com/guidogagl/LSMDB/blob/master/img/softwareArchitectureMySQLMulti.png)
+![SoftwareArchitectureDiagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/softwareArchitectureMySQLMulti.png)
 
 The application has been designed as a multi-client application. Each company leader has the possibility to launch its own application, which will connect independently with the server side, or the database.
 The program can be divided into 3 macro-components: front-end, middleware and back-end.
@@ -391,11 +391,11 @@ Public Methods:
 
 ### Java Diagrams
 
-!["dominating_sets_example2"](https://github.com/guidogagl/LSMDB/blob/master/img/javaImplementation1.png)
+!["dominating_sets_example2"](https://github.com/MatteoDJon/LSMDB/blob/master/img/javaImplementation1.png)
 *Fig. 1: The picture represents the applicationFront package*
 
-!["dominating_sets_example2"](https://github.com/guidogagl/LSMDB/blob/master/img/javaImplementation2.png)
+!["dominating_sets_example2"](https://github.com/MatteoDJon/LSMDB/blob/master/img/javaImplementation2.png)
 *Fig. 2: The picture represents the applicationMiddle package*
 
 (click this link if interested in a better view of the image)
-https://github.com/guidogagl/LSMDB/blob/master/img/javaImplementation2.png
+https://github.com/MatteoDJon/LSMDB/blob/master/img/javaImplementation2.png
