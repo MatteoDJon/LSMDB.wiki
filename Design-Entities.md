@@ -225,4 +225,4 @@ Let us note that with regard to the messages received from each company, to get 
 
 The features analysed above for each _table_, brings us to this JPA-oriented implementation:
 
-![JPA ER diagram](https://github.com/guidogagl/LSMDB/blob/master/img/JPA_ER_Diagram.png)
+![JPA ER diagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/JPA_ER_Diagram.png)
