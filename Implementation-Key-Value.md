@@ -1,6 +1,6 @@
 # Key-Value implementation
 
-![SoftwareArchitectureDiagram](https://github.com/guidogagl/LSMDB/blob/master/img/softwareArchitectureKVMulti.png)
+![SoftwareArchitectureDiagram](https://github.com/MatteoDJon/LSMDB/blob/master/img/softwareArchitectureKVMulti.png)
 
 As explained in the feasibility study, in this project it has been decided to entirely translate the relational model into a key-value one. The bucket of key-value data will be stored on the client-side into 4 shard, constantly updated from a routine executed by the Gestore class.
 
@@ -292,8 +292,8 @@ timer.schedule(task, 0, 30000);
 ```
 ### Java Diagram
 
-!["dominating_sets_example2"](https://github.com/guidogagl/LSMDB/blob/master/img/javaImplementation3.png)
+!["dominating_sets_example2"](https://github.com/MatteoDJon/LSMDB/blob/master/img/javaImplementation3.png)
 *Fig. 2: The picture represents the  package lvDbConnect*
 
 (click this link if interested in a better view of the image)
-https://github.com/guidogagl/LSMDB/blob/master/img/javaImplementation3.png
+https://github.com/MatteoDJon/LSMDB/blob/master/img/javaImplementation3.png
